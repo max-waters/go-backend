@@ -1,0 +1,11 @@
+inheritor_role_oid,inherited_role_oid
+guest,product_viewer
+guest,session_creator
+guest,account_creator
+authed_user,product_viewer
+authed_user,session_holder
+authed_user,account_holder
+administrator,authed_user
+administrator,product_administrator
+administrator,session_administrator
+administrator,account_administrator

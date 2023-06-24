@@ -1,0 +1,57 @@
+name,resource_type,access,constraint_formula
+/product:find,/product,find,
+/product:GET,/product,get,
+/product:PUT,/product,put,
+/product:POST,/product,post,
+/product:DELETE,/product,delete,
+/product/{productId}:find,/product/{productId},find,
+/product/{productId}:GET,/product/{productId},get,
+/product/{productId}:PUT,/product/{productId},put,
+/product/{productId}:POST,/product/{productId},post,
+/product/{productId}:DELETE,/product/{productId},delete,
+/user:find,/user,find,
+/user:GET,/user,get,
+/user:PUT,/user,put,
+/user:POST,/user,post,
+/user:DELETE,/user,delete,
+/user/{userId}:find,/user/{userId},find,
+/user/{userId}:GET,/user/{userId},get,
+/user/{userId}:PUT,/user/{userId},put,
+/user/{userId}:POST,/user/{userId},post,
+/user/{userId}:DELETE,/user/{userId},delete,
+/user/{userId}/verify:POST,/user/{userId}/verify,post,
+/user/{userId}/verify:find,/user/{userId}/verify,find,
+/session:find,/session,find,
+/session:GET,/session,get,
+/session:PUT,/session,put,
+/session:POST,/session,post,
+/session:DELETE,/session,delete,
+/session/{sessionId}:find,/session/{sessionId},find,
+/session/{sessionId}:GET,/session/{sessionId},get,
+/session/{sessionId}:PUT,/session/{sessionId},put,
+/session/{sessionId}:POST,/session/{sessionId},post,
+/session/{sessionId}:DELETE,/session/{sessionId},delete,
+product:find,product,find,
+product:read,product,read,
+product:update,product,update,
+product:delete,product,delete,
+product.public:find,product,find,product.public
+product.public:read,product,read,product.public
+user:find,user,find,
+user:read,user,read,
+user:update,user,update,
+user:delete,user,delete,
+user:register,user,create,self.user_id == ""
+user.self:find,user,find,user.id == self.user_id
+user.self:read,user,read,user.id == self.user_id
+user.self:update,user,update,user.id == self.user_id
+user.self:delete,user,delete,user.id == self.user_id
+session:find,session,find,
+session:read,session,read,
+session:update,session,update,
+session:delete,session,delete,
+session:login,session,create,self.user_id == ""
+session.self:find,session,find,session.user_id == self.user_id
+session.self:read,session,read,session.user_id == self.user_id
+session.self:update,session,update,session.user_id == self.user_id
+session.self:delete,session,delete,session.user_id == self.user_id

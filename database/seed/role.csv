@@ -1,0 +1,12 @@
+name
+product_viewer
+session_creator
+account_creator
+guest
+session_holder
+account_holder
+authed_user
+product_administrator
+account_administrator
+session_administrator
+administrator

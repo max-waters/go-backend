@@ -1,0 +1,12 @@
+api:
+  server:
+    protocol: http
+    host: localhost
+    port: 8080
+    base_path: /app
+  jwt:
+    rsa_private_key_file: ./config/app.rsa
+    rsa_public_key_file: ./config/app.rsa.pub
+    
+db:
+  database_file: ./data/database.db
